@@ -1,0 +1,8 @@
+{
+  "name": "Last Plate — Food Waste Rescue Platform",
+  "description": "Connect restaurants, cafes, hostels, grocery stores, NGOs, and neighbors to rescue surplus food before it goes to waste.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
